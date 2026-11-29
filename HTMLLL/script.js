@@ -470,7 +470,9 @@ for (let i = 0; i < 10; i++) {
 
 
 
+let k = [3, 7, 11, 14, 18];
 
+console.log(k.find(n => n % 2 === 0)); // 14
 
 
 
