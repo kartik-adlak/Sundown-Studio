@@ -487,3 +487,18 @@ console.log(
     year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0)
     ? "Leap Year" : "Not Leap Year"
 );
+
+
+
+
+
+
+
+
+let words = ["apple", "cat", "banana", "dog", "mango"];
+
+for (let word of words) {
+    if (word.length > 4) {
+        console.log(word);
+    }
+}
