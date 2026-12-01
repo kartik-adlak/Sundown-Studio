@@ -502,3 +502,18 @@ for (let word of words) {
         console.log(word);
     }
 }
+
+
+
+
+let username = "admin";
+let password = "12345";
+
+let inputUser = "admin";
+let inputPass = "12345";
+
+if (inputUser === username && inputPass === password) {
+    console.log("Login successful");
+} else {
+    console.log("Invalid credentials");
+}
