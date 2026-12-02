@@ -517,3 +517,29 @@ if (inputUser === username && inputPass === password) {
 } else {
     console.log("Invalid credentials");
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let cart = [
+    { item: "Shirt", price: 500, qty: 2 },
+    { item: "Shoes", price: 1200, qty: 1 },
+    { item: "Watch", price: 800, qty: 1 }
+];
+
+let total = cart.reduce((sum, product) => {
+    return sum + product.price * product.qty;
+}, 0);
+
+console.log(total);
