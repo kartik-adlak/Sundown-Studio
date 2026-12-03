@@ -543,3 +543,22 @@ let total = cart.reduce((sum, product) => {
 }, 0);
 
 console.log(total);
+
+
+
+
+
+
+let user = {
+    name: "Kartik",
+    age: 21
+};
+
+let details = {
+    city: "Bhopal",
+    skill: "JavaScript"
+};
+
+let resul = { ...user, ...details };
+
+console.log(resul);
