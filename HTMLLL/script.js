@@ -562,3 +562,15 @@ let details = {
 let resul = { ...user, ...details };
 
 console.log(resul);
+
+
+
+
+
+
+let seconds = 135;
+
+let minutes = Math.floor(seconds / 60);
+let remaining = seconds % 60;
+
+console.log(minutes + " minutes " + remaining + " seconds");
