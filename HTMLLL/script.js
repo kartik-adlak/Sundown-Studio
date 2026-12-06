@@ -583,3 +583,13 @@ let celsius = 30;
 let fahrenheit = (celsius * 9 / 5) + 32;
 
 console.log(fahrenheit);
+
+
+
+
+
+function generateOTP() {
+    return Math.floor(100000 + Math.random() * 900000);
+}
+
+console.log(generateOTP());
