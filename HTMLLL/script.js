@@ -593,3 +593,11 @@ function generateOTP() {
 }
 
 console.log(generateOTP());
+
+
+
+
+
+let j = [1, 2, [3, 4], 5];
+
+console.log(j.some(Array.isArray));
