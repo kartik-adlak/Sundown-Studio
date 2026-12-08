@@ -601,3 +601,10 @@ console.log(generateOTP());
 let j = [1, 2, [3, 4], 5];
 
 console.log(j.some(Array.isArray));
+
+
+
+
+let st = "I like Java. Java is powerful.";
+
+console.log(st.replace("Java", "JavaScript"));
