@@ -608,3 +608,13 @@ console.log(j.some(Array.isArray));
 let st = "I like Java. Java is powerful.";
 
 console.log(st.replace("Java", "JavaScript"));
+
+
+
+let principal = 10000;
+let rate = 5;
+let time = 2;
+
+let amount = principal * Math.pow(1 + rate / 100, time);
+
+console.log(amount.toFixed(2));
