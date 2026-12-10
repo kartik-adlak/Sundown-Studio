@@ -618,3 +618,11 @@ let time = 2;
 let amount = principal * Math.pow(1 + rate / 100, time);
 
 console.log(amount.toFixed(2));
+
+
+
+
+let s = "hello world hello";
+let w = str.split(" ");
+
+console.log(new Set(w).size !== words.length);
