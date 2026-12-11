@@ -626,3 +626,20 @@ let s = "hello world hello";
 let w = str.split(" ");
 
 console.log(new Set(w).size !== words.length);
+
+
+
+
+
+
+function power(base, exponent) {
+    let result = 1;
+
+    for (let i = 0; i < exponent; i++) {
+        result *= base;
+    }
+
+    return result;
+}
+
+console.log(power(3, 4));
